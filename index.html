@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#234c3a">
+  <meta name="description" content="A personal website of a Year 4 student majoring in Accounting and Finance at The University of Hong Kong.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Xue Zitong (Estelle) · Accounting & Finance">
+  <meta property="og:description" content="Year 4 at The University of Hong Kong. A space for my studies, notes, and what comes next.">
+  <title>Xue Zitong (Estelle) · Accounting & Finance</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./profile.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="Xue Zitong (Estelle), home">
+        <span class="avatar"><img src="./portrait-retouched.png" width="48" height="48" alt="My portrait"></span>
+        <span class="brand-text"><strong id="brand-name">Xue Zitong (Estelle)</strong><span>ACCOUNTING & FINANCE</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+      <nav class="nav" id="main-nav" aria-label="Main navigation">
+        <a href="#about">About me</a>
+        <a href="#studies">My studies</a>
+        <a href="#notebook">Notebook</a>
+        <a href="#contact" class="nav-contact" hidden>Say hello</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, NICE TO MEET YOU</p>
+        <h1 id="hero-title" class="name-title">Xue Zitong <span>(Estelle)</span></h1>
+        <p class="hero-bio" id="hero-bio">I’m a Year 4 student majoring in <strong>Accounting and Finance</strong> at <strong>The University of Hong Kong.</strong></p>
+        <div class="hero-actions"><a class="button" href="#about">Get to know me</a><a class="text-link" href="#notebook">Open my notebook</a></div>
+        <div class="hero-details"><span>THE UNIVERSITY OF HONG KONG</span><span>YEAR 4</span></div>
+      </div>
+      <figure class="portrait-block">
+        <div class="portrait-surround">
+          <img class="hero-portrait" src="./portrait-retouched.png" alt="My portrait beneath cherry blossoms, wearing a pink cardigan" width="1024" height="1536" fetchpriority="high">
+          <div class="portrait-note"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M5 7h8c2 0 3 1 3 3v16c0-2-1-3-3-3H5V7Zm22 0h-8c-2 0-3 1-3 3v16c0-2 1-3 3-3h8V7Z"/><path d="M9 12h3m-3 5h3m8-5h3m-3 5h3"/></svg><span>A chapter in progress.<small>LEARNING AT HKU</small></span></div>
+        </div>
+        <figcaption>THE PERSON BEHIND THE PAGE</figcaption>
+      </figure>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="shell about-layout">
+        <div class="section-label"><span class="little-flower" aria-hidden="true">✳︎</span><p class="eyebrow">A LITTLE INTRODUCTION</p></div>
+        <div class="about-copy">
+          <h2 id="about-title">Still learning.<br><em>Always growing.</em></h2>
+          <p id="about-intro">I’m in my fourth year at The University of Hong Kong, where I major in Accounting and Finance. This website is a place to bring my academic interests and personal work together.</p>
+          <p>As this space grows, I’ll be adding projects, notes, and reflections from my studies. For now, welcome — I’m glad you’re here.</p>
+          <div class="identity-tags"><span>HKU</span><span>Year 4</span><span>Accounting & Finance</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="studies-section shell" id="studies" aria-labelledby="studies-title">
+      <div class="section-heading"><div><p class="eyebrow">WHERE I AM NOW</p><h2 id="studies-title">My academic <em>chapter.</em></h2></div><p>Two fields. <br>A connected perspective.</p></div>
+      <div class="education-row"><div class="university-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="m5 16 19-9 19 9H5Zm3 4h32M11 20v17m9-17v17m9-17v17m9-17v17M6 37h36M4 42h40"/></svg></div><div><h3>The University of Hong Kong</h3><p>Accounting and Finance</p></div><span class="year-label">YEAR 4 STUDENT</span></div>
+      <div class="subjects" aria-label="Fields of study">
+        <details class="subject" open><summary><span class="subject-name">Accounting</span><span class="subject-subtitle">Understanding the business story</span><span class="expand-icon" aria-hidden="true"></span></summary><div class="subject-content"><p>Looking at how financial information is recorded, organised, and communicated — and how it helps us understand a business.</p><div class="subject-keywords"><span>Financial information</span><span>Reporting</span><span>Business context</span></div></div></details>
+        <details class="subject"><summary><span class="subject-name">Finance</span><span class="subject-subtitle">Connecting numbers and decisions</span><span class="expand-icon" aria-hidden="true"></span></summary><div class="subject-content"><p>Exploring how capital is allocated, how value is assessed, and how financial decisions connect to the wider world.</p><div class="subject-keywords"><span>Capital</span><span>Value</span><span>Decision-making</span></div></div></details>
+      </div>
+    </section>
+
+    <section class="notebook-section" id="notebook" aria-labelledby="notebook-title">
+      <div class="shell">
+        <div class="section-heading"><div><p class="eyebrow">A SPACE THAT GROWS WITH ME</p><h2 id="notebook-title">The <em>notebook.</em></h2></div><p>Work, thoughts, and <br>small discoveries along the way.</p></div>
+        <div class="filter-bar" aria-label="Filter notebook entries"><button class="filter active" type="button" data-filter="all" aria-pressed="true">All entries <span class="filter-count" data-count="all">1</span></button><button class="filter" type="button" data-filter="project" aria-pressed="false">Projects <span class="filter-count" data-count="project">0</span></button><button class="filter" type="button" data-filter="note" aria-pressed="false">Notes <span class="filter-count" data-count="note">1</span></button></div>
+        <div class="notebook-grid" id="notebook-entries">
+          <button class="entry-card" type="button" data-entry="welcome" aria-haspopup="dialog"><span class="entry-art" aria-hidden="true"><span class="paper"><span class="paper-title">a beginning.</span><span class="paper-line"></span><span class="paper-line"></span><span class="paper-line short"></span><span class="paper-flower">✳︎</span></span></span><span class="entry-details"><span class="entry-tag">PERSONAL NOTE</span><span class="entry-title">A starting point.</span><span class="entry-summary">A short introduction to this little corner of the internet.</span><span class="read-label">Read the note</span></span></button>
+          <div class="next-entry"><span class="next-symbol" aria-hidden="true">+</span><h3>Room for what’s next.</h3><p>Projects and new notes will find a home here.</p><span>MORE TO COME</span></div>
+        </div>
+        <div class="empty-state" id="empty-state" hidden><span aria-hidden="true">✳︎</span><h3>Something to look forward to.</h3><p>Projects will appear here when they’re ready to share.</p><button class="text-link" id="show-all" type="button">Back to all entries</button></div>
+        <p class="sr-only" role="status" id="filter-status" aria-live="polite"></p>
+        <noscript><p class="noscript-note">Notebook filters and the note reader need JavaScript. The rest of this website is available above.</p></noscript>
+      </div>
+    </section>
+
+    <section class="contact-section shell" id="contact" hidden aria-labelledby="contact-title"><p class="eyebrow">KEEP IN TOUCH</p><h2 id="contact-title">Let’s <em>say hello.</em></h2><div class="contact-links" id="contact-links"></div></section>
+  </main>
+  <footer class="footer shell"><div><a class="footer-brand" href="#home">Here’s to what’s <em>next.</em></a><p>Xue Zitong (Estelle) · Accounting & Finance · HKU</p></div><a class="back-to-top" href="#home">Back to top</a></footer>
+
+  <dialog id="note-dialog" aria-labelledby="note-title"><div class="dialog-top"><span class="eyebrow" id="note-category">PERSONAL NOTE</span><button class="close-dialog" type="button" aria-label="Close note">×</button></div><h2 id="note-title">A starting point.</h2><div class="note-body" id="note-body"><p>Welcome to my personal website.</p><p>I’m a Year 4 student majoring in Accounting and Finance at The University of Hong Kong. I created this space to bring together my studies, projects, and notes as they take shape.</p><p>It’s a beginning, with plenty of room to grow. Thanks for stopping by.</p></div><div class="note-signature">A chapter in progress.</div></dialog>
+</body>
+</html>
